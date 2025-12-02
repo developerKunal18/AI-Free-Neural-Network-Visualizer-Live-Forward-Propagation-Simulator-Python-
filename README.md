@@ -1,0 +1,2 @@
+# AI-Free-Neural-Network-Visualizer-Live-Forward-Propagation-Simulator-Python-
+A tool that:  lets you define a simple neural network (layer sizes),  randomly initializes weights,  visualizes the network in the terminal with ASCII or matplotlib,  runs live forward propagation step-by-step, showing:  neuron activations,  weighted sums,  outputs at every layer,  optionally lets the user enter custom inputs .
